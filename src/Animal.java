@@ -6,7 +6,7 @@ public class Animal {
 
     public void run(){
 
-        System.out.printf("The %s is running", animal);
+        System.out.printf("The %s is running\n", animal);
 
 
     }
