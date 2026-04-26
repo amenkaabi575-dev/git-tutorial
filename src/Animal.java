@@ -11,6 +11,12 @@ public class Animal {
 
     }
 
+    public void jump(){
+
+        System.out.printf("the %s is jumping\n",animal);
+
+    }
+
 
     public Animal(String animal) {
         this.animal = animal;
