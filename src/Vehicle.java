@@ -4,6 +4,7 @@ public class Vehicle {
 
     private String name;
     private long id;
+    private int speed;
 
 
 
@@ -17,9 +18,11 @@ public class Vehicle {
     public Vehicle() {
     }
 
-    public Vehicle(String name, long id) {
+
+    public Vehicle(String name, long id, int speed) {
         this.name = name;
         this.id = id;
+        this.speed = speed;
     }
 
     public String getName() {
@@ -36,5 +39,13 @@ public class Vehicle {
 
     public void setId(long id) {
         this.id = id;
+    }
+
+    public int getSpeed() {
+        return speed;
+    }
+
+    public void setSpeed(int speed) {
+        this.speed = speed;
     }
 }
